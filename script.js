@@ -47,7 +47,7 @@
   const ico = c => `<svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg>`;
   const WA = '918210731101';
   // Google Apps Script web app that saves enquiries to the Google Sheet and emails the centre (empty = WhatsApp only)
-  const SHEET_URL = '';
+  const SHEET_URL = 'https://script.google.com/macros/s/AKfycbyMw3hAnJpgeUCXWbH5ih1ygUbdsQq1fsXkXtycSBPX3d8vDV7fD037NRMLQs-w3zwaUQ/exec';
   const saveEnquiry = data => {
     if (!SHEET_URL) return;
     const body = new URLSearchParams(data);
