@@ -1,5 +1,5 @@
 {
-  // ---- Sample content: replace with the institute's real details ----
+  // ---- Content: edit here ----
   const courses = [
     {id:'adca', fee:'₹3,600', name:'ADCA', tone:'#2f6fe0', bg:'#e8f0fe', desc:'Advanced Diploma in Computer Applications. Computer fundamentals, MS Office, internet, accounting basics and programming, finished with hands-on projects.',
      icon:'<path d="M6 16l18-8 18 8-18 8z" fill="currentColor" opacity=".25"/><path d="M6 16l18-8 18 8-18 8z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 20v9c0 3 5 6 11 6s11-3 11-6v-9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M42 16v12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="42" cy="31" r="2.5" fill="currentColor"/>'},
@@ -9,23 +9,8 @@
      icon:'<rect x="5" y="13" width="38" height="22" rx="4" fill="currentColor" opacity=".2"/><rect x="5" y="13" width="38" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 20h2M17 20h2M23 20h2M29 20h2M35 20h2M11 25h2M17 25h2M23 25h2M29 25h2M35 25h2M15 30h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'},
     {id:'tally', fee:'₹1,500', name:'TallyPrime', tone:'#e0473f', bg:'#fdeaea', desc:'Accounting with TallyPrime and GST. Vouchers, inventory, GST returns and payroll, practised with real business examples so you are ready for an accounts job.',
      icon:'<rect x="10" y="6" width="28" height="36" rx="4" fill="currentColor" opacity=".2"/><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="15" y="11" width="18" height="7" rx="1.5" fill="currentColor"/><g fill="currentColor"><circle cx="17" cy="25" r="2"/><circle cx="24" cy="25" r="2"/><circle cx="31" cy="25" r="2"/><circle cx="17" cy="32" r="2"/><circle cx="24" cy="32" r="2"/><circle cx="31" cy="32" r="2"/></g>'},
-    {id:'web', fee:'₹10,000', name:'Web Development', tone:'#d98a00', bg:'#fff4e0', desc:'Build real websites from scratch. HTML, CSS and JavaScript for the front end, plus back-end basics, with projects you can show to employers.',
+    {id:'web', fee:'₹10,000', name:'Web Development', tone:'#6a4fd8', bg:'#eeeafc', desc:'Build real websites from scratch. HTML, CSS and JavaScript for the front end, plus back-end basics, with projects you can show to employers.',
      icon:'<rect x="5" y="10" width="38" height="26" rx="3" fill="currentColor" opacity=".2"/><rect x="5" y="10" width="38" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M19 18l-5 5 5 5M29 18l5 5-5 5M26 16l-4 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 40h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'}
-  ];
-  const batches = [
-    ['Early morning','7:00 – 9:00 AM','Mon – Sat','College students, job seekers'],
-    ['Morning','9:00 – 11:00 AM','Mon – Sat','Homemakers, beginners'],
-    ['Afternoon','2:00 – 4:00 PM','Mon – Sat','School students after class'],
-    ['Evening','5:00 – 7:00 PM','Mon – Sat','Working professionals'],
-    ['Weekend','10:00 AM – 1:00 PM','Sat & Sun','Anyone with a weekday job']
-  ];
-  const why = [
-    ['30+ years of experience','Teaching computers in Patna since 1995, registered and recognised by the Government of Bihar.','<rect x="6" y="8" width="32" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 38h12M22 30v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="19" r="4" class="ac"/>'],
-    ['Small batches','Limited seats per batch so the trainer can help each student personally.','<circle cx="14" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="16" r="5" class="ac"/><path d="M5 36c1-7 5-10 9-10s8 3 9 10M21 36c1-7 5-10 9-10s8 3 9 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'],
-    ['Learn by doing','Each lesson ends with a real task: a bill in Tally, a budget in Excel, a page on the web.','<path d="M8 32l10-10 6 6 12-14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="14" r="4" class="ac"/>'],
-    ['Flexible timings','Morning, afternoon, evening and weekend batches to fit school, college or work.','<circle cx="22" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 13v9l6 4" class="acs" stroke-width="3" stroke-linecap="round" fill="none"/>'],
-    ['Certificate on completion','Receive a course certificate after passing the final test and project.','<rect x="7" y="7" width="30" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 15h18M13 21h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="31" r="6" class="ac"/><path d="M27 36l-2 6 5-2 5 2-2-6" class="ac"/>'],
-    ['Easy fee instalments','Pay course fees in monthly instalments with no extra charge.','<rect x="5" y="11" width="34" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M5 18h34" stroke="currentColor" stroke-width="3"/><rect x="10" y="24" width="10" height="4" rx="1" class="ac"/>']
   ];
   const faqs = [
     ['I have never used a computer. Can I join?','Yes. DCA starts from the basics, from switching on the computer and using the mouse, so complete beginners are welcome.'],
@@ -35,92 +20,155 @@
     ['Is there a free demo class?','Yes. Book through the enquiry form or WhatsApp and attend one class free before taking admission.'],
     ['Which course is best for getting a job?','For office and accounts jobs, DCA or ADCA plus TallyPrime is a strong combination. For government typing tests, add Typing. For an IT career, start with Web Development. We can help you choose.']
   ];
+  const extra = {
+    adca: {full:'Advanced Diploma in Computer Applications', topics:['Computer fundamentals','MS Word, Excel & PowerPoint','Tally with GST','Internet, email & online forms','Hindi & English typing','DTP basics']},
+    dca: {full:'Diploma in Computer Applications', topics:['Computer basics from zero','MS Word & Excel','PowerPoint presentations','Internet & email','Printing and scanning','Practical lab work']},
+    typing: {full:'Hindi & English Touch Typing', topics:['Home-row technique','Speed drills','Accuracy practice','Hindi (Krutidev / Mangal)','Govt. exam typing tests','Weekly speed checks']},
+    tally: {full:'Accounting with TallyPrime & GST', topics:['Company creation','Vouchers & ledgers','Inventory','GST invoices & returns','Balance sheet & P&L','Payroll basics']},
+    web: {full:'Website Design & Development', topics:['HTML structure','CSS design & layout','JavaScript basics','Responsive websites','Forms & animations','Publish your own site']}
+  };
+  const how = [
+    ['Hands-on','Lab Practice','Every student practises on a computer in every class.','#0595ce','#e3f3fb','<rect x="6" y="9" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 40h16M24 33v7" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 25l6-6 5 4 8-8" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'],
+    ['Weekly','Tests','Short tests every week so you know exactly where you stand.','#e0473f','#fdeaea','<rect x="10" y="6" width="28" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 16h16M16 23h16M16 30h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M28 34l3 3 6-7" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>'],
+    ['Doubt','Clearing','Ask anything, any time in class. No question is too small.','#14a06b','#e6f7ef','<path d="M8 10h32v22H22l-8 7v-7H8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 18a4 4 0 1 1 5 4v2" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="25" cy="28" r="1.8" fill="currentColor"/>'],
+    ['Personal','Attention','Small batches so the trainer can help each student.','#6a4fd8','#eeeafc','<circle cx="24" cy="15" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 41c1-8 7-13 14-13s13 5 14 13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'],
+    ['Course','Certificate','Pass the final test and project to receive your certificate.','#e08a00','#fff3df','<rect x="6" y="8" width="36" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 17h16M13 24h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="30" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M31 35l-1 7 4-2 4 2-1-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>']
+  ];
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ico = c => `<svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg>`;
+  const WA = '918210731101';
 
-  // Courses
-  const grid = $('#courseGrid');
-  grid.innerHTML = courses.map((c, i) => `
-    <article class="course rv" style="--rd:${(i % 3) * 0.08}s;--tone:${c.tone};--tint:${c.bg}">
-      <span class="c-ico"><span><svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg></span></span>
-      <h3>${esc(c.name)}</h3>
-      <p>${esc(c.desc)}</p>
-      <div class="c-foot"><span class="c-fee"><b>${esc(c.fee)}</b><small>Course fee</small></span><a class="c-go" href="#enquire" data-course="${esc(c.id)}" aria-label="Enquire about ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-    </article>`).join('');
+  // ---- Header shadow ----
+  const top = $('#top');
+  addEventListener('scroll', () => top.classList.toggle('scrolled', scrollY > 10), {passive: true});
 
-  // Pre-select course in the form when "Enquire" is pressed on a card
-  const sel = $('#f-course');
-  sel.insertAdjacentHTML('beforeend', courses.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join(''));
-  grid.addEventListener('click', e => {
-    const a = e.target.closest('[data-course]');
-    if (!a) { const card = e.target.closest('.course'); if (card) card.querySelector('.c-go').click(); return; }
-    sel.value = a.dataset.course;
-    setTimeout(() => $('#f-name').focus({preventScroll:true}), 400);
-  });
-
-  // Why us, batches, FAQ
-  $('#whyGrid').innerHTML = why.map(([t, d, icon]) => `<div class="why-item rv"><svg viewBox="0 0 44 44" aria-hidden="true">${icon}</svg><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
-  $('#batchBody').innerHTML = batches.map(r => `<tr>${r.map((v, i) => `<td data-l="${['Batch','Time','Days','Best for'][i]}">${esc(v)}</td>`).join('')}</tr>`).join('');
-  $('#faqList').innerHTML = faqs.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
-
-  // Mobile menu
+  // ---- Mobile menu ----
   const btn = $('#menuBtn'), menu = $('#menu');
-  const setMenu = open => { menu.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.textContent = open ? 'Close' : 'Menu'; };
+  const setMenu = open => { menu.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
   btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
   menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  // Enquiry form (front end only: validation + confirmation; no backend yet)
-  const form = $('#enqForm'), ok = $('#formOk');
+  // ---- Hero slider ----
+  const slides = [...document.querySelectorAll('.hslide')], dots = [...document.querySelectorAll('#dots button')];
+  let si = 0, st = null, sHover = false;
+  const show = i => {
+    si = (i + slides.length) % slides.length;
+    slides.forEach((s, j) => { s.classList.toggle('on', j === si); s.setAttribute('aria-hidden', j !== si); });
+    dots.forEach((d, j) => d.setAttribute('aria-current', j === si));
+  };
+  const autoSlide = () => { clearInterval(st); if (!reduce) st = setInterval(() => { if (!sHover && !document.hidden) show(si + 1); }, 5000); };
+  dots.forEach((d, j) => d.addEventListener('click', () => { show(j); autoSlide(); }));
+  const slider = $('#slider');
+  slider.addEventListener('mouseenter', () => sHover = true);
+  slider.addEventListener('mouseleave', () => sHover = false);
+  let hx = null;
+  slider.addEventListener('touchstart', e => hx = e.touches[0].clientX, {passive: true});
+  slider.addEventListener('touchend', e => { if (hx === null) return; const dx = e.changedTouches[0].clientX - hx; hx = null; if (Math.abs(dx) > 40) { show(si + (dx < 0 ? 1 : -1)); autoSlide(); } });
+  show(0); autoSlide();
+
+  // ---- Popular tiles + course explorer ----
+  $('#tiles').innerHTML = courses.map(c => `<button class="tile" type="button" data-id="${esc(c.id)}" style="--tone:${c.tone};--tint:${c.bg}">${ico(c)}<span>${esc(c.name)}</span></button>`).join('');
+  const tabs = $('#exTabs'), panel = $('#exPanel');
+  tabs.innerHTML = courses.map((c, i) => `<button type="button" role="tab" id="tab-${esc(c.id)}" data-id="${esc(c.id)}" aria-selected="${i === 0}">${esc(c.name)}</button>`).join('');
+  const pick = id => {
+    const c = courses.find(x => x.id === id) || courses[0], x = extra[c.id];
+    tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.id === c.id));
+    panel.setAttribute('aria-labelledby', 'tab-' + c.id);
+    panel.innerHTML = `<div class="ex-card" style="--tone:${c.tone};--tint:${c.bg}">
+      <div><h3>${esc(c.name)}</h3><p class="full">${esc(x.full)}</p><p>${esc(c.desc)}</p>
+        <ul>${x.topics.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+        <div class="ex-foot"><span class="fee">${esc(c.fee)}<small>Course fee</small></span><button class="btn-cyan" type="button" data-open-modal data-course="${esc(c.id)}">Enroll Now</button></div></div>
+      <div class="ex-art" aria-hidden="true">${ico(c)}</div></div>`;
+  };
+  tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b.dataset.id); });
+  tabs.addEventListener('keydown', e => {
+    if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+    const bs = [...tabs.children], i = bs.findIndex(b => b.getAttribute('aria-selected') === 'true');
+    const n = bs[(i + (e.key === 'ArrowRight' ? 1 : -1) + bs.length) % bs.length]; n.focus(); pick(n.dataset.id);
+  });
+  $('#tiles').addEventListener('click', e => { const t = e.target.closest('.tile'); if (!t) return; pick(t.dataset.id); $('#explore').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); });
+  pick(courses[0].id);
+
+  // ---- How we teach, FAQ, footer ----
+  $('#howRow').innerHTML = how.map(([a, b, d, tone, tint, svg], i) => `<div class="how-item rv" style="--rd:${i * .08}s;--tone:${tone};--tint:${tint}"><span class="how-ic"><svg viewBox="0 0 48 48" aria-hidden="true">${svg}</svg></span><h3>${esc(a)}<b>${esc(b)}</b></h3><p>${esc(d)}</p></div>`).join('');
+  $('#faqList').innerHTML = faqs.map(([q, a], i) => `<details class="rv" style="--rd:${i * .05}s"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  $('#footCourses').innerHTML = courses.map(c => `<a href="#explore" data-id="${esc(c.id)}">${esc(c.name)}</a>`).join('');
+  $('#footCourses').addEventListener('click', e => { const a = e.target.closest('a'); if (a) pick(a.dataset.id); });
+
+  // ---- Forms: validate, then open WhatsApp with the details ----
+  const opts = '<option value="">Choose a course</option>' + courses.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  document.querySelectorAll('select[name=course]').forEach(s => s.innerHTML = opts);
   const checks = {
     name: v => v.trim().length >= 2 || 'Please enter your name.',
-    phone: v => { const d = v.replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, ''); return /^[6-9]\d{9}$/.test(d) || 'Please enter a valid 10-digit mobile number.'; },
+    phone: v => /^[6-9]\d{9}$/.test(v.replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, '')) || 'Please enter a valid 10-digit mobile number.',
     course: v => !!v || 'Please choose a course.'
   };
-  const validate = name => {
-    const el = form.elements[name], res = checks[name](el.value);
-    const msg = res === true ? '' : res;
-    $('#e-' + name).textContent = msg;
-    el.setAttribute('aria-invalid', !!msg);
-    return !msg;
+  const wire = form => {
+    const validate = n => {
+      const el = form.elements[n], r = checks[n](el.value), msg = r === true ? '' : r;
+      el.closest('label').querySelector('.err').textContent = msg;
+      el.setAttribute('aria-invalid', !!msg);
+      return !msg;
+    };
+    Object.keys(checks).forEach(n => form.elements[n].addEventListener('blur', () => form.elements[n].value && validate(n)));
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (Object.keys(checks).map(validate).includes(false)) { form.querySelector('[aria-invalid=true]').focus(); return; }
+      const f = form.elements, c = f.course.options[f.course.selectedIndex].text;
+      const time = f.time ? `\nPreferred time: ${f.time.value}` : '';
+      const text = `Hello Charles Computer Centre, I would like to book a free demo class.\nName: ${f.name.value.trim()}\nMobile: ${f.phone.value.trim()}\nCourse: ${c}${time}`;
+      window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      form.reset();
+      closeModal();
+    });
   };
-  Object.keys(checks).forEach(n => form.elements[n].addEventListener('blur', () => validate(n)));
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const results = Object.keys(checks).map(validate);
-    if (results.includes(false)) { form.querySelector('[aria-invalid=true]').focus(); return; }
-    const courseName = sel.options[sel.selectedIndex].text;
-    ok.textContent = `Thanks, ${form.elements.name.value.trim()}! Your enquiry for ${courseName} is noted. (Preview only: the form is not connected to email or WhatsApp yet.)`;
-    ok.hidden = false;
-    form.reset();
-    form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+
+  // ---- Pop-up enquiry ----
+  const modal = $('#modal'), mForm = $('#mForm');
+  let lastFocus = null;
+  const openModal = course => {
+    lastFocus = document.activeElement;
+    if (course) mForm.elements.course.value = course;
+    modal.hidden = false; document.body.classList.add('lock');
+    setTimeout(() => mForm.elements.name.focus(), 50);
+    try { sessionStorage.setItem('ccc-popup', '1'); } catch (_) {}
+  };
+  function closeModal() { if (modal.hidden) return; modal.hidden = true; document.body.classList.remove('lock'); lastFocus && lastFocus.focus && lastFocus.focus(); }
+  document.addEventListener('click', e => {
+    const o = e.target.closest('[data-open-modal]'); if (o) { setMenu(false); openModal(o.dataset.course); return; }
+    if (e.target.closest('[data-close-modal]') || e.target === modal) closeModal();
   });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeModal(); setMenu(false); }
+    if (e.key === 'Tab' && !modal.hidden) {
+      const f = [...modal.querySelectorAll('button,input,select')], first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  wire($('#enqForm')); wire(mForm);
+  let seen = false; try { seen = !!sessionStorage.getItem('ccc-popup'); } catch (_) {}
+  if (!seen && !/[?&]nopopup/.test(location.search)) setTimeout(() => { if (modal.hidden && !document.querySelector('input:focus')) openModal(); }, 8000);
 
   // ---- Scroll reveal ----
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const revealIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('vis'); revealIO.unobserve(e.target); }
   }), {rootMargin: '0px 0px -8% 0px'}) : null;
-  function observeReveals() {
-    document.querySelectorAll('.rv:not(.vis)').forEach(el => revealIO ? revealIO.observe(el) : el.classList.add('vis'));
-  }
-  observeReveals();
+  document.querySelectorAll('.rv').forEach(el => revealIO ? revealIO.observe(el) : el.classList.add('vis'));
 
-  // ---- Digit roll on the stats card ----
-  const statNums = [...document.querySelectorAll('.stats li b')];
-  statNums.forEach(b => {
+  // ---- Digit roll on impact numbers ----
+  document.querySelectorAll('.stats li b').forEach(b => {
     b.setAttribute('aria-label', b.textContent);
     b.innerHTML = [...b.textContent].map((ch, i) => /\d/.test(ch)
       ? `<span class="dg" aria-hidden="true"><span class="dg-in" data-d="${ch}" style="--dd:${i * 0.12}s">${'0123456789'.split('').map(n => `<span>${n}</span>`).join('')}</span></span>`
       : `<span aria-hidden="true">${esc(ch)}</span>`).join('');
   });
-  const rollStats = () => document.querySelectorAll('.dg-in').forEach(c => c.style.transform = `translateY(-${c.dataset.d * 1.1}em)`);
-  const statsEl = document.querySelector('.stats');
-  if (statsEl && revealIO) {
-    const sio = new IntersectionObserver(es => { if (es[0].isIntersecting) { rollStats(); sio.disconnect(); } }, {threshold: .4});
-    sio.observe(statsEl);
-  } else rollStats();
+  const roll = () => document.querySelectorAll('.dg-in').forEach(c => c.style.transform = `translateY(-${c.dataset.d * 1.1}em)`);
+  const statsEl = $('.stats');
+  if (revealIO) { const sio = new IntersectionObserver(es => { if (es[0].isIntersecting) { roll(); sio.disconnect(); } }, {threshold: .4}); sio.observe(statsEl); } else roll();
 
   // ---- Skills ring ----
   const ring = $('#ring'), stage = $('#stage');
@@ -235,7 +283,8 @@
     auto();
   }
 
-  // ---- Live Google map (only on the hosted site; previews block embedded maps) ----
+
+  // ---- Live Google map (hosted site only) ----
   const map = $('#map');
   if (map && window.top === window && location.protocol.startsWith('http')) {
     const f = document.createElement('iframe');
@@ -244,8 +293,6 @@
     f.referrerPolicy = 'no-referrer-when-downgrade';
     f.src = 'https://www.google.com/maps?q=' + encodeURIComponent('Shiv Laxmi Market, Dhira Chak Main Rd, near Durga Mandir, Anisabad, Patna, Bihar 800014') + '&output=embed';
     map.prepend(f);
-    map.querySelector('svg').style.visibility = 'hidden';
-    const pin = map.querySelector('.map-pin'); if (pin) pin.remove();
   }
 
   $('#yr').textContent = new Date().getFullYear();

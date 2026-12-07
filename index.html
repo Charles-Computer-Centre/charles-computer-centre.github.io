@@ -3,133 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charles Computer Centre</title>
-<meta name="claude:search" content="Website for Charles Computer Centre, a computer coaching institute. Visitors watch animated previews of Excel, PowerPoint, Tally, Word and typing lessons on a rotating 3D ring, browse courses with duration and fees, see batch timings, read answers to common questions and send an admission enquiry. Clean white and deep navy design with bright blue accents, heavy bold headings and an illustrated computer lab desk. A landing page for a training institute or computer class.">
-<meta name="description" content="Charles Computer Centre, Patna, since 1995 and recognised by the Government of Bihar: practical computer courses in ADCA, DCA, Typing, TallyPrime and Web Development in Anisabad, Patna, with hands-on lab practice.">
+<title>Charles Computer Centre | Computer Courses in Anisabad, Patna since 1995</title>
+<meta name="claude:search" content="Website for Charles Computer Centre, a computer coaching institute in Patna. Bright white page with a dark blue sliding hero banner, yellow call-to-action badge, pastel popular-course tiles, a tabbed course explorer with fees, a how-we-teach icon row, impact numbers, a free demo booking form that opens WhatsApp, an animated 3D carousel of Excel, PowerPoint, Tally, Word and typing lessons, FAQ, map and a pop-up enquiry form. A landing page for a training institute or computer class.">
+<meta name="description" content="Charles Computer Centre, Anisabad, Patna. Since 1995, registered and recognised by the Government of Bihar. ADCA, DCA, Typing, TallyPrime and Web Development courses with hands-on lab practice. Book a free demo class.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<div class="util">
-  <div class="wrap util-in">
-    <a href="#why" class="util-l"><b>Since 1995</b><span>Registered &amp; recognised by Govt. of Bihar</span></a>
-    <div class="util-r"><a href="tel:+918210731101">+91 82107 31101</a><a href="#contact">Visit us</a></div>
-  </div>
-</div>
 <header class="top" id="top">
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Charles Computer Centre, home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="28" height="19" rx="3" fill="currentColor"/><rect x="5" y="7" width="22" height="13" rx="1.5" fill="var(--bg)"/><path d="M11 13.5h6M11 16.5h10" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><path d="M12 27h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-      <span>Charles <b>Computer Centre</b></span>
+      <span class="logo" aria-hidden="true">C</span>
+      <span class="brand-t">CHARLES <b>COMPUTER CENTRE</b></span>
     </a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Main">
-      <a href="#skills">Skills</a>
-      <a href="#courses">Courses</a>
-      <a href="#why">Why us</a>
-      <a href="#batches" class="smp">Batches</a>
+      <a href="#explore">Courses</a>
+      <a href="#how">How we teach</a>
+      <a href="#skills">Learning lab</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <a class="btn small" href="#enquire">Book a demo <i class="arr">→</i></a>
     </nav>
+    <div class="nav-r">
+      <span class="pill p-navy">SINCE 1995</span>
+      <span class="pill p-cyan">GOVT. RECOGNISED</span>
+      <a class="pill p-peach" href="tel:+918210731101"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg>Contact Us : +91 82107 31101</a>
+      <button class="btn-cyan" type="button" data-open-modal>Book Free Demo</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
-<section class="hero band" id="home">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="trust-badge"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5l2.3 1.7 2.8-.2.9 2.7 2.3 1.6-.9 2.7.9 2.7-2.3 1.6-.9 2.7-2.8-.2L10 18.5l-2.3-1.7-2.8.2-.9-2.7-2.3-1.6.9-2.7-.9-2.7 2.3-1.6.9-2.7 2.8.2z" fill="currentColor"/><path d="M6.5 10.2l2.3 2.3 4.7-4.8" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Since 1995</b> · Registered &amp; recognised by the Government of Bihar</span></p>
-      <h1>Computer skills built for <span>where you want to go</span></h1>
-      <p class="lead">Charles Computer Centre is a hands-on computer institute. From DCA and ADCA to TallyPrime, Typing and Web Development, every course is taught hands-on with a trainer who knows you by name.</p>
-      <div class="cta">
-        <a class="btn big" href="#enquire">Book a free demo class <i class="arr">→</i></a>
-        <a class="txt-link" href="#courses">Find your course <i>↓</i></a>
-      </div>
-    </div>
-    <figure class="hero-art" aria-label="Illustration of a computer lab desk with a lesson on screen">
-      <svg viewBox="0 0 520 440" role="img" aria-hidden="true">
-        <defs>
-          <linearGradient id="g-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2470"/><stop offset="1" stop-color="#000056"/></linearGradient>
-          <linearGradient id="g-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdfdfd"/><stop offset="1" stop-color="#eceef1"/></linearGradient>
-          <linearGradient id="g-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd1d5"/><stop offset="1" stop-color="#b6b9be"/></linearGradient>
-          <radialGradient id="g-glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#0a74d1" stop-opacity=".22"/><stop offset="1" stop-color="#0a74d1" stop-opacity="0"/></radialGradient>
-        </defs>
-        <!-- desk -->
-        <path d="M10 360h500l-24 40H34z" fill="url(#g-desk)"/>
-        <rect x="10" y="352" width="500" height="10" rx="3" fill="#dfe1e4"/>
-        <!-- monitor -->
-        <ellipse cx="270" cy="352" rx="120" ry="8" fill="#000" opacity=".18"/>
-        <path d="M245 300h50l10 50h-70z" fill="#1b1c1f"/>
-        <rect x="200" y="344" width="140" height="10" rx="5" fill="#26282c"/>
-        <rect x="80" y="40" width="380" height="265" rx="16" fill="url(#g-body)"/>
-        <rect x="80" y="40" width="380" height="3" rx="1.5" fill="#55585e"/>
-        <rect x="96" y="56" width="348" height="222" rx="6" fill="url(#g-screen)"/>
-        <!-- screen: spreadsheet lesson -->
-        <rect x="96" y="56" width="348" height="26" rx="6" fill="#e2e4e8"/>
-        <circle cx="112" cy="69" r="4" fill="#0a74d1"/><circle cx="126" cy="69" r="4" fill="#c4c7cc"/><circle cx="140" cy="69" r="4" fill="#c4c7cc"/>
-        <text x="270" y="73" text-anchor="middle" font-size="11" font-family="Geist, sans-serif" fill="#55585e">Lesson 12 · Monthly budget</text>
-        <g font-family="Geist, sans-serif" font-size="11" fill="#2b2d31">
-          <rect x="110" y="94" width="190" height="168" fill="#fff" stroke="#d6d8dc"/>
-          <g stroke="#e3e5e8"><path d="M110 118h190M110 142h190M110 166h190M110 190h190M110 214h190M110 238h190M190 94v168"/></g>
-          <rect x="110" y="94" width="190" height="24" fill="#f1f2f4"/>
-          <text x="118" y="110" font-weight="600">Item</text><text x="292" y="110" text-anchor="end" font-weight="600">Amount</text>
-          <text x="118" y="134">Rent</text><text x="292" y="134" text-anchor="end">8,000</text>
-          <text x="118" y="158">Groceries</text><text x="292" y="158" text-anchor="end">4,500</text>
-          <text x="118" y="182">Travel</text><text x="292" y="182" text-anchor="end">1,200</text>
-          <text x="118" y="206">Internet</text><text x="292" y="206" text-anchor="end">700</text>
-          <rect x="190" y="214" width="110" height="24" fill="#e6f2fc" stroke="#0a74d1" stroke-width="1.5"/>
-          <text x="118" y="230" font-weight="600">Total</text><text x="292" y="230" text-anchor="end" font-weight="700" fill="#0a5aa8">14,400</text>
-          <text x="118" y="254" fill="#7a7d83">=SUM(B2:B5)</text>
-        </g>
-        <!-- chart on screen -->
-        <g>
-          <rect x="314" y="94" width="116" height="168" rx="4" fill="#fff" stroke="#d6d8dc"/>
-          <rect x="330" y="150" width="18" height="96" rx="2" fill="#000056"/>
-          <rect x="356" y="190" width="18" height="56" rx="2" fill="#8b8e94"/>
-          <rect x="382" y="222" width="18" height="24" rx="2" fill="#0a74d1"/>
-          <rect x="408" y="234" width="12" height="12" rx="2" fill="#c4c7cc"/>
-          <path d="M324 246h100" stroke="#c4c7cc"/>
-          <text x="372" y="124" text-anchor="middle" font-size="11" font-family="Geist, sans-serif" fill="#55585e">Spending</text>
-        </g>
-        <!-- keyboard -->
-        <path d="M150 382h240l14 14H136z" fill="#2b2d31"/>
-        <path d="M150 382h240l-3 -4H153z" fill="#55585e"/>
-        <g fill="#45484e">
-          <rect x="160" y="385" width="220" height="3" rx="1"/><rect x="156" y="390" width="228" height="3" rx="1"/>
-        </g>
-        <!-- mouse -->
-        <ellipse cx="430" cy="392" rx="14" ry="9" fill="#2b2d31"/><path d="M430 384v6" stroke="#0a74d1" stroke-width="2" stroke-linecap="round"/>
-        <!-- notebook & pen -->
-        <g transform="rotate(-8 70 380)"><rect x="34" y="368" width="78" height="24" rx="2" fill="#fff" stroke="#cfd1d5"/><path d="M44 376h50M44 384h36" stroke="#c4c7cc" stroke-width="2"/></g>
-        <rect x="58" y="398" width="60" height="5" rx="2.5" fill="#0a74d1" transform="rotate(-12 88 400)"/>
-        <!-- cursor -->
-        <path class="cursor" d="M296 212l0 20 5-5 4 9 4-2-4-9 7 0z" fill="#0f1012" stroke="#fff" stroke-width="1.5"/>
-      </svg>
-      <figcaption><b>Practice on your own system, every class</b><a href="#why">See how we teach →</a></figcaption>
-    </figure>
-  </div>
+<section class="hero" id="home" aria-label="Welcome">
   <div class="wrap">
-    <div class="stats">
-      <a class="stats-top smp" href="#batches"><span><b>New batches</b> start every month</span><span>View timings →</span></a>
-      <ul>
-        <li><b>30+</b><span>years of teaching, since 1995</span></li>
-        <li><b>5</b><span>career-focused courses</span></li>
-        <li><b>Govt.</b><span>registered &amp; recognised, Bihar</span></li>
-        <li><b>Free</b><span>demo class before you join</span></li>
+    <div class="slider" id="slider" aria-roledescription="carousel">
+      <div class="hslide hs1 on" aria-roledescription="slide" aria-label="1 of 3">
+        <div class="s-txt">
+          <span class="tag">Since 1995 · Anisabad, Patna</span>
+          <h1>Start Your Computer Journey <br>with <em>Confidence</em> Today!</h1>
+          <p>At Charles Computer Centre, we turn beginners into confident computer users. Practical lab classes in ADCA, DCA, Typing, TallyPrime and Web Development, taught step by step.</p>
+          <div class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5zm-1.2 13.2l6-6-1.4-1.4-4.6 4.6-2.2-2.2-1.4 1.4z"/></svg><span><b>Registered &amp; recognised</b> by the Government of Bihar</span></div>
+        </div>
+        <button class="badge" type="button" data-open-modal><small>Book a</small>FREE DEMO</button>
+        <div class="s-art" aria-hidden="true">
+          <svg viewBox="0 0 360 300">
+            <circle cx="190" cy="150" r="118" fill="#fff" opacity=".07"/>
+            <circle cx="190" cy="150" r="84" fill="#fff" opacity=".07"/>
+            <g class="fl f1"><rect x="78" y="70" width="224" height="148" rx="12" fill="#0f1d3a" stroke="#4cc9ff" stroke-width="3"/><rect x="90" y="82" width="200" height="124" rx="6" fill="#fff"/>
+              <rect x="102" y="94" width="80" height="10" rx="5" fill="#0595ce"/><rect x="102" y="112" width="120" height="7" rx="3.5" fill="#c9d6e4"/><rect x="102" y="126" width="100" height="7" rx="3.5" fill="#c9d6e4"/>
+              <rect x="112" y="186" width="16" height="10" rx="2" fill="#02bdfe" class="gb b1"/><rect x="136" y="172" width="16" height="24" rx="2" fill="#0595ce" class="gb b2"/><rect x="160" y="160" width="16" height="36" rx="2" fill="#0c5896" class="gb b3"/><rect x="184" y="148" width="16" height="48" rx="2" fill="#ffd60a" class="gb b4"/>
+              <circle cx="250" cy="160" r="26" fill="#eaf3f9"/><path d="M250 160V134a26 26 0 0 1 24 16z" fill="#02bdfe"/></g>
+            <rect x="160" y="218" width="60" height="16" fill="#0f1d3a"/><rect x="124" y="234" width="132" height="10" rx="5" fill="#0f1d3a"/>
+                        <g class="fl f3"><rect x="286" y="24" width="60" height="60" rx="16" fill="#02bdfe"/><path d="M302 54l8-10 8 10-8 10zM322 44h12M322 54h12M322 64h8" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+            <g class="fl f4"><rect x="292" y="210" width="56" height="56" rx="16" fill="#fff"/><path d="M306 238l8 8 16-18" stroke="#14a06b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+            <g class="fl f2"><rect x="10" y="200" width="78" height="44" rx="12" fill="#fff"/><text x="49" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#0c5896" font-family="Poppins,Arial">A s d f</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="hslide hs2" aria-roledescription="slide" aria-label="2 of 3">
+        <div class="s-txt">
+          <h1>You Practise.<br><em>You See the Progress.</em></h1>
+          <ul class="ticks"><li>Hands-on lab practice</li><li>Weekly tests and feedback</li><li>Doubt clearing in every class</li><li>Certificate on completion</li></ul>
+          <button class="btn-yellow" type="button" data-open-modal>Book a FREE Demo</button>
+        </div>
+        <div class="s-art" aria-hidden="true">
+          <svg viewBox="0 0 360 300">
+            <circle cx="190" cy="150" r="118" fill="#fff" opacity=".07"/>
+            <g class="fl f1"><rect x="70" y="56" width="236" height="170" rx="14" fill="#fff"/><rect x="70" y="56" width="236" height="30" rx="14" fill="#2b1a55"/><rect x="70" y="72" width="236" height="14" fill="#2b1a55"/>
+              <circle cx="88" cy="71" r="4" fill="#ff6b8b"/><circle cx="102" cy="71" r="4" fill="#ffd60a"/><circle cx="116" cy="71" r="4" fill="#3ddc97"/>
+              <text x="92" y="116" font-size="13" font-weight="700" fill="#1a2439" font-family="Poppins,Arial">Weekly test</text>
+              <rect x="92" y="128" width="190" height="10" rx="5" fill="#eee"/><rect x="92" y="128" width="160" height="10" rx="5" fill="#ff4f8b" class="gw"/>
+              <rect x="92" y="150" width="190" height="10" rx="5" fill="#eee"/><rect x="92" y="150" width="130" height="10" rx="5" fill="#a259ff" class="gw"/>
+              <rect x="92" y="172" width="190" height="10" rx="5" fill="#eee"/><rect x="92" y="172" width="175" height="10" rx="5" fill="#ffb020" class="gw"/>
+              <text x="92" y="208" font-size="12" font-weight="600" fill="#5b6478" font-family="Poppins,Arial">Typing · Tally · Excel</text></g>
+            <g class="fl f3"><circle cx="300" cy="60" r="34" fill="#ffd60a"/><text x="300" y="68" text-anchor="middle" font-size="22" font-weight="800" fill="#2b1a55" font-family="Poppins,Arial">A+</text></g>
+            <g class="fl f2"><rect x="16" y="196" width="88" height="56" rx="14" fill="#ff4f8b"/><text x="60" y="222" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" font-family="Poppins,Arial">45</text><text x="60" y="240" text-anchor="middle" font-size="10" font-weight="600" fill="#fff" font-family="Poppins,Arial">words / min</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="hslide hs3" aria-roledescription="slide" aria-label="3 of 3">
+        <div class="s-txt">
+          <span class="tag">Job-ready skills</span>
+          <h1>Learn Tally, Excel &amp; Web.<br><em>Get Job-Ready.</em></h1>
+          <p>From office work and accounts to building your own website, our courses teach the skills employers in Patna ask for.</p>
+          <a class="btn-yellow" href="#explore">Explore Courses</a>
+        </div>
+        <div class="s-art" aria-hidden="true">
+          <svg viewBox="0 0 360 300">
+            <circle cx="190" cy="150" r="118" fill="#fff" opacity=".07"/>
+            <g class="fl f1"><rect x="80" y="60" width="200" height="180" rx="14" fill="#fff"/><rect x="80" y="60" width="200" height="34" rx="14" fill="#0c5896"/><rect x="80" y="80" width="200" height="14" fill="#0c5896"/>
+              <text x="180" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="Poppins,Arial">TAX INVOICE</text>
+              <rect x="98" y="110" width="90" height="8" rx="4" fill="#c9d6e4"/><rect x="98" y="128" width="164" height="1.5" fill="#dde5ee"/>
+              <rect x="98" y="140" width="70" height="7" rx="3.5" fill="#c9d6e4"/><rect x="220" y="140" width="42" height="7" rx="3.5" fill="#0595ce"/>
+              <rect x="98" y="158" width="80" height="7" rx="3.5" fill="#c9d6e4"/><rect x="220" y="158" width="42" height="7" rx="3.5" fill="#0595ce"/>
+              <rect x="98" y="176" width="60" height="7" rx="3.5" fill="#c9d6e4"/><rect x="220" y="176" width="42" height="7" rx="3.5" fill="#0595ce"/>
+              <rect x="180" y="204" width="82" height="20" rx="6" fill="#ffd60a"/></g>
+            <g class="fl f3"><rect x="262" y="26" width="84" height="60" rx="14" fill="#14a06b"/><text x="304" y="62" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Poppins,Arial">GST ✓</text></g>
+            <g class="fl f2"><rect x="14" y="170" width="90" height="70" rx="14" fill="#02bdfe"/><text x="59" y="214" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="ui-monospace,Consolas,monospace">&lt;/&gt;</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="dots" id="dots" role="group" aria-label="Choose slide"><button aria-label="Slide 1" aria-current="true"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
+    </div>
+
+    <div class="popular rv">
+      <h2 class="lbl">Popular Courses:</h2>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band explore" id="explore" aria-labelledby="ex-h">
+  <div class="wrap">
+    <h2 class="sec-h rv" id="ex-h"><small>Explore What You Can Learn</small>with Charles Computer Centre</h2>
+    <div class="ex-tabs rv" id="exTabs" role="tablist" aria-label="Courses"></div>
+    <div class="ex-panel" id="exPanel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band how" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 class="sec-h rv" id="how-h"><small>How</small>Charles Computer Centre Teaches</h2>
+    <div class="how-row" id="howRow"></div>
+  </div>
+</section>
+
+<section class="band impact" aria-labelledby="imp-h">
+  <div class="wrap">
+    <div class="imp-box rv">
+      <h2 id="imp-h">Charles Computer Centre's <em>Impact:</em></h2>
+      <ul class="stats">
+        <li><b>1995</b><span>Established in Patna</span></li>
+        <li><b>30+</b><span>Years of teaching</span></li>
+        <li><b>5</b><span>Job-ready courses</span></li>
+        <li><b>Govt.</b><span>Registered &amp; recognised, Bihar</span></li>
       </ul>
     </div>
   </div>
 </section>
 
+<section class="band demo" id="enquire" aria-labelledby="demo-h">
+  <div class="wrap demo-in">
+    <div class="demo-txt rv">
+      <h2 id="demo-h">Book your <em>Free Demo</em> session</h2>
+      <p>Attend one class free before you take admission. Fill in your details and we will confirm your slot on WhatsApp.</p>
+      <svg class="demo-art" viewBox="0 0 320 200" aria-hidden="true">
+        <rect x="40" y="30" width="220" height="140" rx="14" fill="#fff" stroke="#cfe3f1" stroke-width="2"/>
+        <rect x="40" y="30" width="220" height="36" rx="14" fill="#0595ce"/><rect x="40" y="52" width="220" height="14" fill="#0595ce"/>
+        <text x="150" y="54" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Poppins,Arial">FREE DEMO CLASS</text>
+        <g fill="#eaf3f9"><rect x="58" y="82" width="34" height="26" rx="6"/><rect x="100" y="82" width="34" height="26" rx="6"/><rect x="142" y="82" width="34" height="26" rx="6"/><rect x="184" y="82" width="34" height="26" rx="6"/><rect x="58" y="118" width="34" height="26" rx="6"/><rect x="142" y="118" width="34" height="26" rx="6"/><rect x="184" y="118" width="34" height="26" rx="6"/></g>
+        <rect x="100" y="118" width="34" height="26" rx="6" fill="#ffd60a" class="pulse"/>
+        <circle cx="262" cy="150" r="30" fill="#02bdfe"/><path d="M248 150l10 10 18-20" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </div>
+    <form class="form card rv" id="enqForm" novalidate>
+      <label>Student name<input id="f-name" name="name" autocomplete="name" placeholder="Enter your name" required><small class="err" id="e-name"></small></label>
+      <label>Mobile number<input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required><small class="err" id="e-phone"></small></label>
+      <label>Course<select id="f-course" name="course" required><option value="">Choose a course</option></select><small class="err" id="e-course"></small></label>
+      <label>Preferred time<select id="f-time" name="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+      <button class="btn-grad" type="submit">Book Free Demo</button>
+      <p class="fine">Opens WhatsApp with your details filled in. Just press send.</p>
+    </form>
+  </div>
+</section>
 <section class="band skills" id="skills" aria-labelledby="skills-h">
   <div class="wrap">
     <div class="skills-head rv">
-      <p class="eyebrow">Skills you'll master</p>
+      <p class="eyebrow">Empowering Students</p>
       <h2 id="skills-h">Get confident with <span class="roll-word" id="rollWord" aria-live="polite"><span class="rw-in"><span>Excel</span><span>PowerPoint</span><span>Tally</span><span>MS Word</span><span>Typing</span></span></span></h2>
       <p>Every course is hands-on. Here's a peek at what you'll be doing in class.</p>
     </div>
@@ -220,165 +264,68 @@
   </div>
 </section>
 
-<section class="band courses" id="courses" aria-labelledby="courses-h">
+<section class="band cta" aria-labelledby="cta-h">
   <div class="wrap">
-    <div class="sec-head rv">
-      <div><p class="eyebrow">Our courses</p><h2 id="courses-h">Courses that get you <span>job-ready</span></h2></div>
-      <p>Practical courses for beginners, students and job seekers. Tap a course to enquire.</p>
+    <div class="cta-box rv">
+      <h2 id="cta-h">Ready to find the right course for you? <span aria-hidden="true">🚀</span></h2>
+      <p>Talk to us about your goal: a government job, office work, accounts or your own website. We will suggest the course that fits.</p>
+      <div class="cta-btns"><button class="btn-yellow" type="button" data-open-modal>Book Free Demo</button><a class="btn-ghost" href="tel:+918210731101">Call +91 82107 31101</a></div>
     </div>
-    <div class="course-grid" id="courseGrid" aria-live="polite"></div>
-      </div>
-</section>
-
-<section class="band why" id="why" aria-labelledby="why-h">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div><p class="eyebrow">One centre, every skill you need</p><h2 id="why-h">Why students choose <span>Charles Computer Centre</span></h2></div>
-      <p>Everything here is built around hands-on practice, not just theory.</p>
-    </div>
-    <div class="why-grid" id="whyGrid"></div>
-  </div>
-</section>
-
-<section class="band steps-band" aria-labelledby="steps-h">
-  <div class="wrap">
-    <p class="eyebrow">Getting started</p>
-    <h2 id="steps-h">From first call to first class</h2>
-    <ol class="steps rv">
-      <li><h3>Enquire</h3><p>Fill the form or visit the centre. We call you back within a day.</p></li>
-      <li><h3>Free demo class</h3><p>Sit in a real class and meet the trainer before you pay anything.</p></li>
-      <li><h3>Pick a batch</h3><p>Choose the timing that suits your school, college or job.</p></li>
-      <li><h3>Start learning</h3><p>Get your login, course material and your own lab seat.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band batches smp" id="batches" aria-labelledby="batches-h">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2 id="batches-h">Batch timings</h2>
-      <p>Monday to Saturday. Weekend-only batches for working students.</p>
-    </div>
-    <div class="scroll">
-      <table class="stack">
-        <thead><tr><th>Batch</th><th>Time</th><th>Days</th><th>Best for</th></tr></thead>
-        <tbody id="batchBody"></tbody>
-      </table>
-    </div>
-    <p class="sample-note">Sample timings shown. Replace with your own.</p>
   </div>
 </section>
 
 <section class="band faq" id="faq" aria-labelledby="faq-h">
-  <div class="wrap faq-grid">
-    <div>
-      <p class="eyebrow">FAQ</p>
-      <h2 id="faq-h">Common questions from parents and students</h2>
-      <p>Can't find your answer? Call us or send an enquiry and we'll reply within a day.</p>
-    </div>
+  <div class="wrap faq-in">
+    <h2 class="sec-h rv" id="faq-h"><small>Frequently Asked</small>Questions</h2>
     <div class="faq-list" id="faqList"></div>
   </div>
 </section>
 
-<section class="band enquire" id="enquire" aria-labelledby="enq-h">
-  <div class="wrap enq-grid">
-    <div class="enq-copy">
-      <h2 id="enq-h">Book your free demo class</h2>
-      <p>Tell us what you'd like to learn. We'll call you to fix a time that suits you.</p>
-      <ul class="ticks">
-        <li>No fee for the demo class</li>
-        <li>Talk to the trainer about your goals</li>
-        <li>See the lab and course material</li>
-      </ul>
-    </div>
-    <form class="form" id="enqForm" novalidate>
-      <div class="field">
-        <label for="f-name">Full name</label>
-        <input id="f-name" name="name" autocomplete="name" required>
-        <small class="err" id="e-name"></small>
-      </div>
-      <div class="field">
-        <label for="f-phone">Mobile number</label>
-        <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required>
-        <small class="err" id="e-phone"></small>
-      </div>
-      <div class="field">
-        <label for="f-course">Course</label>
-        <select id="f-course" name="course" required><option value="">Choose a course</option></select>
-        <small class="err" id="e-course"></small>
-      </div>
-      <div class="field">
-        <label for="f-time">Preferred time</label>
-        <select id="f-time" name="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Weekend</option></select>
-      </div>
-      <div class="field full">
-        <label for="f-msg">Message (optional)</label>
-        <textarea id="f-msg" name="msg" rows="3"></textarea>
-      </div>
-      <button class="btn full big" type="submit">Request a call back <i class="arr">→</i></button>
-      <p class="form-ok" id="formOk" role="status" hidden></p>
-    </form>
-  </div>
-</section>
-
-<section class="band cta-band" aria-labelledby="cta-h">
-  <div class="wrap cta-in">
-    <h2 id="cta-h">Every student deserves to learn <span>at their own pace</span></h2>
-    <div class="cta">
-      <a class="btn big" href="#enquire">Book a free demo class <i class="arr">→</i></a>
-      <a class="btn big ghost-l" href="#courses">Browse courses</a>
-    </div>
-  </div>
-</section>
-
 <section class="band contact" id="contact" aria-labelledby="contact-h">
-  <div class="wrap contact-grid">
-    <div>
-      <h2 id="contact-h">Visit the centre</h2>
-      <dl class="info">
-        <dt>Address</dt><dd>2nd Floor, Shiv Laxmi Market, Dhira Chak Main Rd,<br>near Durga Mandir, Dhira Chak, Anisabad,<br>Patna, Bihar 800014</dd>
-        <dt>Phone</dt><dd><a href="tel:+918210731101">+91 82107 31101</a></dd>
-        <dt>WhatsApp</dt><dd><a href="https://wa.me/918210731101" rel="noopener">+91 82107 31101</a></dd>
-        <dt>Email</dt><dd><a href="mailto:kishorejaiswal395@gmail.com">kishorejaiswal395@gmail.com</a></dd>
-        <dt class="smp">Hours</dt><dd class="smp">Mon to Sat, 7:00 AM to 8:00 PM</dd>
-      </dl>
-      <p class="sample-note">Opening hours are still a sample.</p>
+  <div class="wrap contact-in">
+    <div class="rv">
+      <h2 class="sec-h left" id="contact-h"><small>Visit</small>Our Centre</h2>
+      <ul class="c-list">
+        <li><b>Address</b>2nd Floor, Shiv Laxmi Market, Dhira Chak Main Rd, near Durga Mandir, Dhira Chak, Anisabad, Patna, Bihar 800014</li>
+        <li><b>Phone &amp; WhatsApp</b><a href="tel:+918210731101">+91 82107 31101</a></li>
+        <li><b>Email</b><a href="mailto:kishorejaiswal395@gmail.com">kishorejaiswal395@gmail.com</a></li>
+      </ul>
+      <a class="btn-cyan" href="https://www.google.com/maps/search/?api=1&amp;query=Charles+Computer+Centre%2C+2nd+Floor%2C+Shiv+Laxmi+Market%2C+Dhira+Chak+Main+Rd%2C+near+Durga+Mandir%2C+Dhira+Chak%2C+Anisabad%2C+Patna%2C+Bihar+800014" target="_blank" rel="noopener">Get directions</a>
     </div>
-    <div class="map" id="map">
-      <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map illustration of the centre location">
-        <rect width="400" height="260" fill="var(--panel2)"/>
-        <g stroke="var(--line)" stroke-width="14" fill="none" stroke-linecap="round"><path d="M-10 170 C120 150 220 190 410 120"/><path d="M140 -10 L170 270"/><path d="M300 -10 L260 270"/></g>
-        <g stroke="var(--bg)" stroke-width="2" stroke-dasharray="8 8" fill="none"><path d="M-10 170 C120 150 220 190 410 120"/></g>
-        <circle cx="214" cy="160" r="26" fill="var(--accent)" opacity=".18"/>
-        <path d="M214 120c-15 0-26 11-26 25 0 19 26 41 26 41s26-22 26-41c0-14-11-25-26-25z" fill="var(--accent)"/>
-        <circle cx="214" cy="145" r="9" fill="#fff"/>
-      </svg>
-      <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Charles+Computer+Centre%2C+2nd+Floor%2C+Shiv+Laxmi+Market%2C+Dhira+Chak+Main+Rd%2C+near+Durga+Mandir%2C+Dhira+Chak%2C+Anisabad%2C+Patna%2C+Bihar+800014" target="_blank" rel="noopener">Get directions on Google Maps <i class="arr">→</i></a>
-      <span class="map-pin">Dhira Chak, Anisabad, Patna</span>
-    </div>
+    <div class="map rv" id="map"><div class="map-ph"><span>Dhira Chak, Anisabad, Patna</span></div></div>
   </div>
 </section>
 </main>
 
-<footer class="foot band">
+<footer class="foot">
   <div class="wrap foot-grid">
     <div>
-      <p class="brand-f">Charles Computer Centre</p>
-      <p>Since 1995 · Registered &amp; recognised by the Government of Bihar.</p>
-      <p>Practical computer training for students, job seekers and small business owners.</p>
-      <p>2nd Floor, Shiv Laxmi Market, Dhira Chak Main Rd, near Durga Mandir, Anisabad, Patna 800014 · <a href="tel:+918210731101">+91 82107 31101</a></p>
+      <a class="brand light" href="#home"><span class="logo" aria-hidden="true">C</span><span class="brand-t">CHARLES <b>COMPUTER CENTRE</b></span></a>
+      <p>Since 1995 · Registered &amp; recognised by the Government of Bihar. Practical computer training for students, job seekers and small business owners in Patna.</p>
     </div>
-    <nav aria-label="Footer">
-      <a href="#courses">Courses</a><a href="#batches" class="smp">Batches</a><a href="#faq">FAQ</a><a href="#enquire">Enquire</a><a href="#contact">Contact</a>
-    </nav>
-    <p class="copy">© <span id="yr"></span> Charles Computer Centre. All rights reserved.</p>
+    <div><h3>Courses</h3><nav aria-label="Courses" id="footCourses"></nav></div>
+    <div><h3>Quick links</h3><nav aria-label="Quick links"><a href="#how">How we teach</a><a href="#skills">Learning lab</a><a href="#enquire">Free demo</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div>
+    <div><h3>Contact</h3><p>2nd Floor, Shiv Laxmi Market, Dhira Chak Main Rd, near Durga Mandir, Anisabad, Patna 800014</p><p><a href="tel:+918210731101">+91 82107 31101</a><br><a href="mailto:kishorejaiswal395@gmail.com">kishorejaiswal395@gmail.com</a></p></div>
   </div>
+  <p class="wrap copy">© <span id="yr"></span> Charles Computer Centre. All rights reserved.</p>
 </footer>
 
-<a class="wa" href="https://wa.me/918210731101" rel="noopener" aria-label="Chat on WhatsApp">
+<a class="wa" href="https://wa.me/918210731101" rel="noopener" target="_blank" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>
-  <span>WhatsApp us</span>
 </a>
+
+<div class="modal" id="modal" hidden>
+  <div class="m-card" role="dialog" aria-modal="true" aria-labelledby="m-h">
+    <button class="m-x" type="button" aria-label="Close" data-close-modal>×</button>
+    <div class="m-top"><span class="logo" aria-hidden="true">C</span><h2 id="m-h">Get Started with Charles Computer Centre</h2><p>Book a free demo class. We will reply on WhatsApp.</p></div>
+    <form class="form" id="mForm" novalidate>
+      <label>Student name<input name="name" autocomplete="name" placeholder="Enter your name" required><small class="err"></small></label>
+      <label>Mobile number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required><small class="err"></small></label>
+      <label>Course<select name="course" required><option value="">Choose a course</option></select><small class="err"></small></label>
+      <button class="btn-grad" type="submit">Submit</button>
+    </form>
+  </div>
+</div>
 
 <script src="script.js"></script>
 </body>
