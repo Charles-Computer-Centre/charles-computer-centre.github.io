@@ -20,7 +20,7 @@
     ['Weekend','10:00 AM – 1:00 PM','Sat & Sun','Anyone with a weekday job']
   ];
   const why = [
-    ['One student, one computer','Every student gets their own system for the whole class, so you practise instead of watching.','<rect x="6" y="8" width="32" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 38h12M22 30v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="19" r="4" class="ac"/>'],
+    ['30+ years of experience','Teaching computers in Patna since 1995, registered and recognised by the Government of Bihar.','<rect x="6" y="8" width="32" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 38h12M22 30v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="19" r="4" class="ac"/>'],
     ['Small batches','Limited seats per batch so the trainer can help each student personally.','<circle cx="14" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="30" cy="16" r="5" class="ac"/><path d="M5 36c1-7 5-10 9-10s8 3 9 10M21 36c1-7 5-10 9-10s8 3 9 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'],
     ['Learn by doing','Each lesson ends with a real task: a bill in Tally, a budget in Excel, a page on the web.','<path d="M8 32l10-10 6 6 12-14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="14" r="4" class="ac"/>'],
     ['Flexible timings','Morning, afternoon, evening and weekend batches to fit school, college or work.','<circle cx="22" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="3"/><path d="M22 13v9l6 4" class="acs" stroke-width="3" stroke-linecap="round" fill="none"/>'],

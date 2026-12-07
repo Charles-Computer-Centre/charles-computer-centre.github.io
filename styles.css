@@ -399,3 +399,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);bo
 .course:hover .c-go{transform:translateX(3px);background:var(--navy)}
 @media (prefers-reduced-motion:reduce){.course,.c-ico>span,.c-go{transition:none}}
 .js .course.rv.vis:hover{transform:translateY(-4px)}
+
+/* trust badge in hero */
+.trust-badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;padding:8px 14px 8px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font-size:14px;box-shadow:0 6px 16px -10px rgba(0,0,86,.35)}
+.trust-badge svg{width:22px;height:22px;color:var(--blue);flex:none}
+.trust-badge b{font-weight:800}
+@media (max-width:600px){.trust-badge{font-size:13px;border-radius:14px}.util-l span{display:none}}
