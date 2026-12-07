@@ -37,21 +37,22 @@ button{font-family:inherit}
 .pill svg{width:13px;height:13px}
 .p-navy{background:var(--deep);color:#fff}
 .p-cyan{background:var(--cyan);color:#fff}
-.p-peach{background:#fff1e3;color:#e0741a;font-weight:600;letter-spacing:0}
+.p-peach{height:40px;padding:0 16px;background:#fff1e3;color:#e0741a;font-size:14px;font-weight:600;letter-spacing:0}
+.p-peach svg{width:15px;height:15px}
 
 /* header */
 .top{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--line);transition:box-shadow .3s}
 .top.scrolled{box-shadow:0 6px 24px -12px rgba(26,36,57,.25)}
-.nav{display:flex;align-items:center;gap:22px;height:68px}
+.nav{display:flex;align-items:center;gap:40px;height:72px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);flex:none}
 .logo{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--cyan),var(--deep));color:#fff;font-weight:800;font-size:20px;flex:none}
 .brand-t{font-weight:800;font-size:15px;line-height:1.1;letter-spacing:.02em;color:var(--deep)}
 .brand-t b{display:block;font-size:11px;font-weight:600;color:var(--cyan);letter-spacing:.12em}
-.menu{display:flex;gap:20px;font-size:14px;font-weight:500;color:var(--ink)}
+.menu{display:flex;gap:32px;font-size:15px;font-weight:500;color:var(--ink)}
 .menu a{position:relative;padding:6px 0}
 .menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cyan);transform:scaleX(0);transition:transform .25s}
 .menu a:hover::after{transform:none}
-.nav-r{margin-left:auto;display:flex;align-items:center;gap:10px}
+.nav-r{margin-left:auto;display:flex;align-items:center;gap:14px}
 .menu-btn{display:none;margin-left:auto;width:44px;height:44px;border:0;background:var(--soft);border-radius:10px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:4px}
 .menu-btn span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
 .menu-btn[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
@@ -344,14 +345,13 @@ body.lock{overflow:hidden}
 .dg-in span{height:1.1em;display:block}
 
 @media (max-width:1100px){
-  .nav-r .pill{display:none}
   .how-row{grid-template-columns:repeat(3,minmax(0,1fr))}
   .imp-box{grid-template-columns:1fr}
 }
 @media (max-width:860px){
   .menu-btn{display:flex}
   .nav-r{display:none}
-  .menu{position:absolute;left:0;right:0;top:68px;flex-direction:column;gap:0;background:#fff;padding:8px 24px 20px;box-shadow:0 20px 30px -20px rgba(26,36,57,.35);display:none}
+  .menu{position:absolute;left:0;right:0;top:72px;flex-direction:column;gap:0;background:#fff;padding:8px 24px 20px;box-shadow:0 20px 30px -20px rgba(26,36,57,.35);display:none}
   .menu.open{display:flex}
   .menu a{padding:12px 0;border-bottom:1px solid var(--line)}
   .hslide{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:32px 28px 100px;gap:0;align-content:start}
@@ -393,5 +393,5 @@ body.lock{overflow:hidden}
   .js .rv{opacity:1;transform:none}
 }
 .menu a{white-space:nowrap}
-@media (max-width:1280px){.nav-r .pill{display:none}}
+@media (max-width:1080px){.nav-r .pill{display:none}.nav{gap:28px}.menu{gap:24px}}
 .btn-cyan,.btn-yellow{white-space:nowrap}
