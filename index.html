@@ -156,7 +156,7 @@
   <div class="wrap">
     <div class="skills-head rv">
       <p class="eyebrow">Empowering Students</p>
-      <h2 id="skills-h">Get confident with <span class="roll-word" id="rollWord" aria-live="polite"><span class="rw-in"><span>Excel</span><span>PowerPoint</span><span>Tally</span><span>MS Word</span><span>Typing</span></span></span></h2>
+      <h2 id="skills-h">Get confident with <span class="roll-word" id="rollWord" aria-live="polite"><span class="rw-in"><span>Excel</span><span>PowerPoint</span><span>Tally</span><span>MS Word</span><span>Typing</span><span>C / C++</span><span>JavaScript</span><span>Python</span></span></span></h2>
       <p>Every course is hands-on. Here's a peek at what you'll be doing in class.</p>
     </div>
     <div class="stage" id="stage">
@@ -227,8 +227,8 @@
           </div>
         </article>
 
-        <article class="app" data-app="typing" style="--c:#4b3fc4" aria-label="Typing: speed practice on the keyboard">
-          <header class="app-bar"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="3" fill="currentColor"/><path d="M4 6h1M7 6h2M11 6h1M4 9h1M7 9h2M11 9h1M5 11.5h6" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg>Typing Tutor</header>
+        <article class="app" data-app="typing" style="--c:#4b3fc4" aria-label="Typing: Hindi and English speed practice on the keyboard">
+          <header class="app-bar"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="3" fill="currentColor"/><path d="M4 6h1M7 6h2M11 6h1M4 9h1M7 9h2M11 9h1M5 11.5h6" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg>Typing Tutor <span class="bar-pill tp-lang">English</span></header>
           <div class="app-body tp">
             <div class="tp-stats"><span><b class="count" data-to="42">42</b> WPM</span><span><b class="count" data-to="98">98</b>% accuracy</span></div>
             <p class="tp-text"><span class="tp-done type t-tp">the quick brown fox jumps</span><span class="tp-rest"> over the lazy dog</span></p>
@@ -238,10 +238,34 @@
           </div>
         </article>
 
+        <article class="app code" data-app="cpp" style="--c:#00599c;--n:8" aria-label="C and C++: writing and running a program">
+          <header class="app-bar"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="3" fill="currentColor"/><path d="M6 5L3.5 8 6 11M10 5l2.5 3L10 11" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>marks.cpp<span class="bar-pill run">▶ Run</span></header>
+          <div class="app-body cd">
+            <div class="src"><div class="cl" style="--i:0"><span class="ln">1</span><span class="cx"><i class="kw">#include</i> <i class="st">&lt;iostream&gt;</i></span></div><div class="cl" style="--i:1"><span class="ln">2</span><span class="cx"><i class="kw">using namespace</i> std;</span></div><div class="cl" style="--i:2"><span class="ln">3</span><span class="cx"><i class="kw">int</i> <i class="fn">main</i>() {</span></div><div class="cl" style="--i:3"><span class="ln">4</span><span class="cx">  <i class="kw">int</i> marks[] = {<i class="nu">78</i>, <i class="nu">85</i>, <i class="nu">92</i>};</span></div><div class="cl" style="--i:4"><span class="ln">5</span><span class="cx">  <i class="kw">int</i> total = <i class="nu">0</i>;</span></div><div class="cl" style="--i:5"><span class="ln">6</span><span class="cx">  <i class="kw">for</i> (<i class="kw">int</i> m : marks) total += m;</span></div><div class="cl" style="--i:6"><span class="ln">7</span><span class="cx">  cout &lt;&lt; <i class="st">&quot;Average: &quot;</i> &lt;&lt; total / <i class="nu">3</i>;</span></div><div class="cl" style="--i:7"><span class="ln">8</span><span class="cx">}</span></div></div>
+            <div class="out"><b>Output</b><span>Average: 85</span></div>
+          </div>
+        </article>
+
+        <article class="app code" data-app="js" style="--c:#b8860b;--n:5" aria-label="JavaScript: writing and running code">
+          <header class="app-bar"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="3" fill="currentColor"/><path d="M6 5L3.5 8 6 11M10 5l2.5 3L10 11" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>students.js<span class="bar-pill run">▶ Run</span></header>
+          <div class="app-body cd">
+            <div class="src"><div class="cl" style="--i:0"><span class="ln">1</span><span class="cx"><i class="kw">const</i> students = [<i class="st">&quot;Aman&quot;</i>, <i class="st">&quot;Priya&quot;</i>, <i class="st">&quot;Ravi&quot;</i>];</span></div><div class="cl" style="--i:1"><span class="ln">2</span><span class="cx"></span></div><div class="cl" style="--i:2"><span class="ln">3</span><span class="cx">students.<i class="fn">forEach</i>((name, i) =&gt; {</span></div><div class="cl" style="--i:3"><span class="ln">4</span><span class="cx">  console.<i class="fn">log</i>(`${i + <i class="nu">1</i>}. ${name}`);</span></div><div class="cl" style="--i:4"><span class="ln">5</span><span class="cx">});</span></div></div>
+            <div class="out"><b>Output</b><span>1. Aman</span><span>2. Priya</span><span>3. Ravi</span></div>
+          </div>
+        </article>
+
+        <article class="app code" data-app="python" style="--c:#3572a5;--n:4" aria-label="Python: writing and running a program">
+          <header class="app-bar"><svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" rx="3" fill="currentColor"/><path d="M6 5L3.5 8 6 11M10 5l2.5 3L10 11" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>fees.py<span class="bar-pill run">▶ Run</span></header>
+          <div class="app-body cd">
+            <div class="src"><div class="cl" style="--i:0"><span class="ln">1</span><span class="cx">fees = {<i class="st">&quot;DCA&quot;</i>: <i class="nu">2500</i>, <i class="st">&quot;ADCA&quot;</i>: <i class="nu">3600</i>}</span></div><div class="cl" style="--i:1"><span class="ln">2</span><span class="cx"></span></div><div class="cl" style="--i:2"><span class="ln">3</span><span class="cx"><i class="kw">for</i> course, fee <i class="kw">in</i> fees.<i class="fn">items</i>():</span></div><div class="cl" style="--i:3"><span class="ln">4</span><span class="cx">    <i class="fn">print</i>(course, <i class="st">&quot;: ₹&quot;</i>, fee)</span></div></div>
+            <div class="out"><b>Output</b><span>DCA : ₹ 2500</span><span>ADCA : ₹ 3600</span></div>
+          </div>
+        </article>
+
       </div>
     </div>
     <div class="skill-tabs" id="skillTabs" role="group" aria-label="Choose a skill">
-      <button data-i="0" aria-pressed="true">Excel</button><button data-i="1">PowerPoint</button><button data-i="2">Tally</button><button data-i="3">MS Word</button><button data-i="4">Typing</button>
+      <button data-i="0" aria-pressed="true">Excel</button><button data-i="1">PowerPoint</button><button data-i="2">Tally</button><button data-i="3">MS Word</button><button data-i="4">Typing (Hindi + English)</button><button data-i="5">C / C++</button><button data-i="6">JavaScript</button><button data-i="7">Python</button>
     </div>
   </div>
 </section>

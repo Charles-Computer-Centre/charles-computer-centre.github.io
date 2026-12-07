@@ -235,7 +235,8 @@
         const d = Math.abs(rel);
         a.style.transform = `translateX(${rel * X * (d > 1 ? .8 : 1)}px) translateZ(${-d * 170}px) rotateY(${-Math.sign(rel) * Math.min(d, 1) * 32}deg)`;
         a.style.zIndex = 10 - d;
-        a.style.opacity = d > 1 ? .25 : '';
+        a.style.opacity = d > 2 ? 0 : d > 1 ? .25 : '';
+        a.style.visibility = d > 2 ? 'hidden' : '';
       });
     };
 
@@ -254,7 +255,11 @@
     const runTyping = card => {
       clearInterval(typer);
       const done = card.querySelector('.tp-done'), rest = card.querySelector('.tp-rest');
-      const text = 'the quick brown fox jumps over the lazy dog';
+      const texts = ['the quick brown fox jumps over the lazy dog', 'भारत मेरा देश है और मुझे इस पर गर्व है'];
+      const lang = card.querySelector('.tp-lang'), box = card.querySelector('.tp-text');
+      let li = 0, text = texts[0];
+      const setLang = () => { text = texts[li]; lang.textContent = li ? 'हिंदी' : 'English'; box.classList.toggle('hi', li === 1); };
+      setLang();
       let i = 0;
       const show = () => { done.textContent = text.slice(0, i); rest.textContent = text.slice(i); };
       if (reduce) { i = 25; show(); return; }
@@ -263,7 +268,8 @@
         card.querySelectorAll('.kb span.hit').forEach(k => k.classList.remove('hit'));
         const key = card.querySelector(`.kb span[data-k="${ch === ' ' ? ' ' : ch}"]`);
         if (key) key.classList.add('hit');
-        i = (i + 1) % (text.length + 6);
+        i++;
+        if (i > text.length + 6) { i = 0; li = 1 - li; setLang(); }
         show();
       }, 170);
     };
@@ -281,7 +287,7 @@
       card.querySelectorAll('.count').forEach(countUp);
       if (card.dataset.app === 'typing') runTyping(card); else clearInterval(typer);
       tabs.forEach((t, j) => t.setAttribute('aria-pressed', j === cur));
-      rwIn.style.transform = `translateY(-${cur * 1.08}em)`;
+      rwIn.style.transform = `translateY(-${cur * 1.3}em)`;
       rw.style.width = words[cur].scrollWidth + 'px';
     };
 
