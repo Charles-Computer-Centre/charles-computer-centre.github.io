@@ -234,6 +234,22 @@ body.lock{overflow:hidden}
 .skills{overflow:hidden;background:#fff}
 .eyebrow{margin:0 0 6px;color:var(--blue);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
 .skills h2{font-size:clamp(28px,3.6vw,46px);font-weight:700}
+
+/* hero slide 1: glowing keyboard that types by itself */
+.hs1{background:#070d2e}
+.hs1 .s-txt,.hs1 .badge{position:relative;z-index:2}
+.hs1 .badge{position:absolute;left:84%;top:74%}
+.kbd-bg{position:absolute;inset:0;overflow:hidden;perspective:1000px;z-index:0;pointer-events:none}
+.kbd-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,13,46,.95) 0,rgba(7,13,46,.8) 36%,rgba(7,13,46,0) 62%,rgba(7,13,46,.1)),linear-gradient(0deg,rgba(7,13,46,.7),transparent 30%),radial-gradient(circle at 75% 45%,rgba(2,189,254,.18),transparent 50%)}
+.kbd{position:absolute;left:42%;top:14%;display:grid;gap:9px;transform:rotateX(50deg) rotateZ(-16deg);transform-style:preserve-3d;animation:kdrift 16s ease-in-out infinite alternate}
+@keyframes kdrift{to{transform:rotateX(50deg) rotateZ(-16deg) translate(-70px,-40px)}}
+.kbd .row{display:flex;gap:9px}
+.kbd span{flex:none;width:60px;height:56px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(#1d2a5e,#121b45);color:rgba(140,200,255,.85);font:600 15px Poppins,Arial,sans-serif;text-shadow:0 0 8px rgba(60,170,255,.9);box-shadow:inset 0 -4px 0 rgba(0,0,0,.45),0 0 0 1px rgba(70,140,255,.28),0 7px 0 #050920,0 0 14px rgba(40,120,255,.12);transition:background .3s,color .3s,box-shadow .3s,transform .1s}
+.kbd span.w15{width:90px}.kbd span.w18{width:112px}.kbd span.w22{width:136px}.kbd span.sp{width:400px}
+.kbd span.hit{transform:translateY(5px);background:linear-gradient(#35c8ff,#0b7fd6);color:#fff;text-shadow:0 0 10px #fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.3),0 0 0 1px #6fd8ff,0 2px 0 #050920,0 0 34px 8px rgba(2,189,254,.65);transition:transform .05s,background .05s,box-shadow .05s}
+.kbd span.amb{color:rgba(170,215,255,.95);box-shadow:inset 0 -4px 0 rgba(0,0,0,.45),0 0 0 1px rgba(110,180,255,.5),0 7px 0 #050920,0 0 22px rgba(60,150,255,.35)}
+.typed{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:6px 12px;border-radius:8px;background:rgba(2,189,254,.12);border:1px solid rgba(2,189,254,.35);font:600 13px ui-monospace,Consolas,monospace;color:#bfeaff;min-height:32px}
+.typed::after{content:"";width:2px;height:16px;background:var(--cyan);animation:kBlink 1s steps(1) infinite}
 .skills{overflow:hidden}
 .skills-head{text-align:center;display:flex;flex-direction:column;align-items:center}
 .skills-head p:last-child{color:var(--muted)}
@@ -349,6 +365,10 @@ body.lock{overflow:hidden}
   .imp-box{grid-template-columns:1fr}
 }
 @media (max-width:860px){
+  .hs1 .badge{left:auto;top:auto}
+  .kbd{left:-14%;top:66%;transform:rotateX(52deg) rotateZ(-12deg) scale(.62);transform-origin:left top;animation:none}
+  .kbd-bg::after{background:linear-gradient(180deg,rgba(7,13,46,.96) 0,rgba(7,13,46,.88) 58%,rgba(7,13,46,.1) 80%,rgba(7,13,46,.5))}
+  .hs1{min-height:760px}
   .menu-btn{display:flex}
   .nav-r{display:none}
   .menu{position:absolute;left:0;right:0;top:72px;flex-direction:column;gap:0;background:#fff;padding:8px 24px 20px;box-shadow:0 20px 30px -20px rgba(26,36,57,.35);display:none}

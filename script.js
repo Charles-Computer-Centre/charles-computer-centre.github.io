@@ -153,6 +153,43 @@
   let seen = false; try { seen = !!sessionStorage.getItem('ccc-popup'); } catch (_) {}
   if (!seen && !/[?&]nopopup/.test(location.search)) setTimeout(() => { if (modal.hidden && !document.querySelector('input:focus')) openModal(); }, 8000);
 
+
+  // ---- Hero keyboard: keys light up as words type themselves ----
+  const kbd = $('#kbd');
+  if (kbd) {
+    const rows = [
+      [['Esc'],'1','2','3','4','5','6','7','8','9','0','-','=',['⌫','w18']],
+      [['Tab','w15'],'Q','W','E','R','T','Y','U','I','O','P','[',']'],
+      [['Caps','w18'],'A','S','D','F','G','H','J','K','L',';',['Enter','w22']],
+      [['Shift','w22'],'Z','X','C','V','B','N','M',',','.','/',['Shift','w22']],
+      [['Ctrl','w15'],['Alt','w15'],['','sp'],['Alt','w15'],['Ctrl','w15']]
+    ];
+    kbd.innerHTML = rows.map(r => `<div class="row">${r.map(k => { const [t, c] = Array.isArray(k) ? k : [k, '']; return `<span class="${c}" data-k="${t === '' ? ' ' : t.toLowerCase()}">${esc(t)}</span>`; }).join('')}</div>`).join('');
+    const keys = [...kbd.querySelectorAll('span')];
+    const typed = $('#typed');
+    const words = ['charles computer centre', 'learn typing', 'tally with gst', 'ms excel', 'web development', 'since 1995'];
+    let w = 0, ch = 0, pause = 0;
+    const slide1 = kbd.closest('.hslide');
+    const tick = () => {
+      if (document.hidden || !slide1.classList.contains('on')) return;
+      keys.forEach(k => k.classList.remove('hit'));
+      if (Math.random() < .35) { const a = keys[Math.random() * keys.length | 0]; a.classList.add('amb'); setTimeout(() => a.classList.remove('amb'), 900); }
+      if (pause > 0) { pause--; return; }
+      const word = words[w];
+      if (ch < word.length) {
+        const key = kbd.querySelector(`span[data-k="${word[ch]}"]`);
+        if (key) key.classList.add('hit');
+        ch++;
+        typed.textContent = word.slice(0, ch);
+      } else {
+        const bk = kbd.querySelector('span[data-k="⌫"]'); if (bk) bk.classList.add('hit');
+        w = (w + 1) % words.length; ch = 0; pause = 7;
+      }
+    };
+    if (reduce) typed.textContent = words[0];
+    else setInterval(tick, 150);
+  }
+
   // ---- Scroll reveal ----
   const revealIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('vis'); revealIO.unobserve(e.target); }
