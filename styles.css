@@ -70,7 +70,8 @@ button{font-family:inherit}
 .s-txt>*{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
 .hslide.on .s-txt>*{opacity:1;transform:none}
 .hslide.on .s-txt>:nth-child(2){transition-delay:.12s}.hslide.on .s-txt>:nth-child(3){transition-delay:.24s}.hslide.on .s-txt>:nth-child(4){transition-delay:.36s}
-.tag{display:inline-block;padding:5px 14px;border-radius:8px;background:#fff;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:16px}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);color:rgba(255,255,255,.9);font-weight:500;font-size:13px;letter-spacing:.02em;margin-bottom:18px}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 4px rgba(255,214,10,.18)}
 .hslide h1{color:#fff;font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1.18}
 .hslide h1 em{font-style:normal;color:var(--yellow)}
 .hslide p{font-size:14px;color:rgba(255,255,255,.88);max-width:52ch}
