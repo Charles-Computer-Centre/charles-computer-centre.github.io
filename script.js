@@ -1,17 +1,16 @@
 {
   // ---- Sample content: replace with the institute's real details ----
   const courses = [
-    {id:'basic', cat:'Beginner', name:'Basic Computer Course', desc:'Windows, typing, internet, email, online forms and digital payments. Ideal first course for any age.', dur:'2 months', fee:'₹3,000'},
-    {id:'ccc', cat:'Beginner', name:'CCC Exam Preparation', desc:'Complete syllabus for the NIELIT CCC exam with weekly mock tests in the lab.', dur:'3 months', fee:'₹4,500'},
-    {id:'office', cat:'Office', name:'MS Office & Advanced Excel', desc:'Word, PowerPoint and Excel up to VLOOKUP, pivot tables and charts for office work.', dur:'3 months', fee:'₹5,500'},
-    {id:'dca', cat:'Diploma', name:'DCA (Diploma in Computer Applications)', desc:'Fundamentals, Office, internet, Tally basics and a mini project. Good for government job forms.', dur:'6 months', fee:'₹9,000'},
-    {id:'adca', cat:'Diploma', name:'ADCA (Advanced Diploma)', desc:'Everything in DCA plus Tally Prime, Photoshop, HTML and C basics with a final project.', dur:'12 months', fee:'₹16,000'},
-    {id:'tally', cat:'Accounting', name:'Tally Prime with GST', desc:'Vouchers, inventory, GST returns and payroll using real business examples.', dur:'3 months', fee:'₹6,000'},
-    {id:'python', cat:'Programming', name:'Python Programming', desc:'Logic building, Python basics, files and small projects. Great for school and college students.', dur:'3 months', fee:'₹7,000'},
-    {id:'cpp', cat:'Programming', name:'C & C++', desc:'Programming foundations for Class 11 to 12 and BCA/B.Tech first-year students.', dur:'3 months', fee:'₹6,500'},
-    {id:'web', cat:'Design', name:'Web Design', desc:'HTML, CSS and JavaScript. Build and publish your own responsive website.', dur:'4 months', fee:'₹8,000'},
-    {id:'graphic', cat:'Design', name:'Graphic Design', desc:'Photoshop, CorelDRAW and Canva for posters, social media posts and print.', dur:'3 months', fee:'₹7,500'},
-    {id:'typing', cat:'Beginner', name:'Hindi & English Typing', desc:'Speed and accuracy practice for clerk, data entry and SSC typing tests.', dur:'1 month', fee:'₹1,500'}
+    {id:'adca', name:'ADCA', tone:'#2f6fe0', bg:'#e8f0fe', desc:'Advanced Diploma in Computer Applications. Computer fundamentals, MS Office, internet, accounting basics and programming, finished with hands-on projects.',
+     icon:'<path d="M6 16l18-8 18 8-18 8z" fill="currentColor" opacity=".25"/><path d="M6 16l18-8 18 8-18 8z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 20v9c0 3 5 6 11 6s11-3 11-6v-9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M42 16v12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="42" cy="31" r="2.5" fill="currentColor"/>'},
+    {id:'dca', name:'DCA', tone:'#14a06b', bg:'#e6f7ef', desc:'Diploma in Computer Applications. Learn MS Office, internet, email and the core computer skills every job asks for. No experience needed.',
+     icon:'<rect x="7" y="9" width="34" height="23" rx="3" fill="currentColor" opacity=".2"/><rect x="7" y="9" width="34" height="23" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 18h16M16 24h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M18 39h12M24 32v7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'},
+    {id:'typing', name:'Typing', tone:'#e08a00', bg:'#fff3df', desc:'Touch typing in Hindi and English. Type faster and more accurately without looking at the keys. Great for clerk, data entry and government typing tests.',
+     icon:'<rect x="5" y="13" width="38" height="22" rx="4" fill="currentColor" opacity=".2"/><rect x="5" y="13" width="38" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 20h2M17 20h2M23 20h2M29 20h2M35 20h2M11 25h2M17 25h2M23 25h2M29 25h2M35 25h2M15 30h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'},
+    {id:'tally', name:'TallyPrime', tone:'#e0473f', bg:'#fdeaea', desc:'Accounting with TallyPrime and GST. Vouchers, inventory, GST returns and payroll, practised with real business examples so you are ready for an accounts job.',
+     icon:'<rect x="10" y="6" width="28" height="36" rx="4" fill="currentColor" opacity=".2"/><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="15" y="11" width="18" height="7" rx="1.5" fill="currentColor"/><g fill="currentColor"><circle cx="17" cy="25" r="2"/><circle cx="24" cy="25" r="2"/><circle cx="31" cy="25" r="2"/><circle cx="17" cy="32" r="2"/><circle cx="24" cy="32" r="2"/><circle cx="31" cy="32" r="2"/></g>'},
+    {id:'web', name:'Web Development', tone:'#d98a00', bg:'#fff4e0', desc:'Build real websites from scratch. HTML, CSS and JavaScript for the front end, plus back-end basics, with projects you can show to employers.',
+     icon:'<rect x="5" y="10" width="38" height="26" rx="3" fill="currentColor" opacity=".2"/><rect x="5" y="10" width="38" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M19 18l-5 5 5 5M29 18l5 5-5 5M26 16l-4 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 40h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'}
   ];
   const batches = [
     ['Early morning','7:00 – 9:00 AM','Mon – Sat','College students, job seekers'],
@@ -29,45 +28,33 @@
     ['Easy fee instalments','Pay course fees in monthly instalments with no extra charge.','<rect x="5" y="11" width="34" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M5 18h34" stroke="currentColor" stroke-width="3"/><rect x="10" y="24" width="10" height="4" rx="1" class="ac"/>']
   ];
   const faqs = [
-    ['I have never used a computer. Can I join?','Yes. The Basic Computer Course starts from switching on the computer and using the mouse. Most of our beginners are confident within a few weeks.'],
+    ['I have never used a computer. Can I join?','Yes. DCA starts from the basics, from switching on the computer and using the mouse, so complete beginners are welcome.'],
     ['Do you give a certificate?','Yes, every course ends with a test and a project, and you receive a course completion certificate from the centre.'],
-    ['Can I pay the fee in instalments?','Yes. Longer courses like DCA and ADCA can be paid monthly. Ask at the front desk for the plan that suits you.'],
+    ['Can I pay the fee in instalments?','Yes. Longer courses like DCA and ADCA can be paid in parts. Ask at the front desk for the plan that suits you.'],
     ['What if I miss a class?','Tell your trainer in advance and you can attend the same topic in another batch that week, subject to seats.'],
     ['Is there a free demo class?','Yes. Book through the enquiry form or WhatsApp and attend one class free before taking admission.'],
-    ['Which course is best for getting a job?','For office jobs, MS Office & Advanced Excel plus Tally Prime is a strong combination. For IT careers, start with Python or Web Design. Our counsellor can help you choose.']
+    ['Which course is best for getting a job?','For office and accounts jobs, DCA or ADCA plus TallyPrime is a strong combination. For government typing tests, add Typing. For an IT career, start with Web Development. We can help you choose.']
   ];
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-  // Courses + filter
-  const cats = ['All', ...new Set(courses.map(c => c.cat))];
-  const chips = $('#chips'), grid = $('#courseGrid');
-  const renderCourses = cat => {
-    const list = cat === 'All' ? courses : courses.filter(c => c.cat === cat);
-    grid.innerHTML = list.map((c, i) => `
-      <article class="course rv" style="--rd:${(i%4)*0.06}s">
-        <span class="tag">${esc(c.cat)}</span>
-        <h3>${esc(c.name)}</h3>
-        <p>${esc(c.desc)}</p>
-        <div class="meta"><span>Duration: <b>${esc(c.dur)}</b></span><span class="fee">${esc(c.fee)}</span></div>
-        <a class="btn" href="#enquire" data-course="${esc(c.id)}">Enquire about this course <i class="arr">→</i></a>
-      </article>`).join('');
-  };
-  chips.innerHTML = cats.map((c, i) => `<button class="chip" aria-pressed="${i === 0}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
-  chips.addEventListener('click', e => {
-    const b = e.target.closest('.chip'); if (!b) return;
-    chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
-    renderCourses(b.dataset.cat);
-    observeReveals();
-  });
-  renderCourses('All');
+  // Courses
+  const grid = $('#courseGrid');
+  grid.innerHTML = courses.map((c, i) => `
+    <article class="course rv" style="--rd:${(i % 3) * 0.08}s;--tone:${c.tone};--tint:${c.bg}">
+      <span class="c-ico"><span><svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg></span></span>
+      <h3>${esc(c.name)}</h3>
+      <p>${esc(c.desc)}</p>
+      <div class="c-foot"><span>Enquire about ${esc(c.name)}</span><a class="c-go" href="#enquire" data-course="${esc(c.id)}" aria-label="Enquire about ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </article>`).join('');
 
   // Pre-select course in the form when "Enquire" is pressed on a card
   const sel = $('#f-course');
   sel.insertAdjacentHTML('beforeend', courses.map(c => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join(''));
   grid.addEventListener('click', e => {
-    const a = e.target.closest('[data-course]'); if (!a) return;
+    const a = e.target.closest('[data-course]');
+    if (!a) { const card = e.target.closest('.course'); if (card) card.querySelector('.c-go').click(); return; }
     sel.value = a.dataset.course;
     setTimeout(() => $('#f-name').focus({preventScroll:true}), 400);
   });
