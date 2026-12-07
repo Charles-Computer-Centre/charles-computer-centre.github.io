@@ -1,15 +1,15 @@
 {
   // ---- Sample content: replace with the institute's real details ----
   const courses = [
-    {id:'adca', name:'ADCA', tone:'#2f6fe0', bg:'#e8f0fe', desc:'Advanced Diploma in Computer Applications. Computer fundamentals, MS Office, internet, accounting basics and programming, finished with hands-on projects.',
+    {id:'adca', fee:'₹3,600', name:'ADCA', tone:'#2f6fe0', bg:'#e8f0fe', desc:'Advanced Diploma in Computer Applications. Computer fundamentals, MS Office, internet, accounting basics and programming, finished with hands-on projects.',
      icon:'<path d="M6 16l18-8 18 8-18 8z" fill="currentColor" opacity=".25"/><path d="M6 16l18-8 18 8-18 8z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 20v9c0 3 5 6 11 6s11-3 11-6v-9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M42 16v12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="42" cy="31" r="2.5" fill="currentColor"/>'},
-    {id:'dca', name:'DCA', tone:'#14a06b', bg:'#e6f7ef', desc:'Diploma in Computer Applications. Learn MS Office, internet, email and the core computer skills every job asks for. No experience needed.',
+    {id:'dca', fee:'₹2,500', name:'DCA', tone:'#14a06b', bg:'#e6f7ef', desc:'Diploma in Computer Applications. Learn MS Office, internet, email and the core computer skills every job asks for. No experience needed.',
      icon:'<rect x="7" y="9" width="34" height="23" rx="3" fill="currentColor" opacity=".2"/><rect x="7" y="9" width="34" height="23" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 18h16M16 24h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M18 39h12M24 32v7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'},
-    {id:'typing', name:'Typing', tone:'#e08a00', bg:'#fff3df', desc:'Touch typing in Hindi and English. Type faster and more accurately without looking at the keys. Great for clerk, data entry and government typing tests.',
+    {id:'typing', fee:'₹400', name:'Typing', tone:'#e08a00', bg:'#fff3df', desc:'Touch typing in Hindi and English. Type faster and more accurately without looking at the keys. Great for clerk, data entry and government typing tests.',
      icon:'<rect x="5" y="13" width="38" height="22" rx="4" fill="currentColor" opacity=".2"/><rect x="5" y="13" width="38" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 20h2M17 20h2M23 20h2M29 20h2M35 20h2M11 25h2M17 25h2M23 25h2M29 25h2M35 25h2M15 30h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'},
-    {id:'tally', name:'TallyPrime', tone:'#e0473f', bg:'#fdeaea', desc:'Accounting with TallyPrime and GST. Vouchers, inventory, GST returns and payroll, practised with real business examples so you are ready for an accounts job.',
+    {id:'tally', fee:'₹1,500', name:'TallyPrime', tone:'#e0473f', bg:'#fdeaea', desc:'Accounting with TallyPrime and GST. Vouchers, inventory, GST returns and payroll, practised with real business examples so you are ready for an accounts job.',
      icon:'<rect x="10" y="6" width="28" height="36" rx="4" fill="currentColor" opacity=".2"/><rect x="10" y="6" width="28" height="36" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="15" y="11" width="18" height="7" rx="1.5" fill="currentColor"/><g fill="currentColor"><circle cx="17" cy="25" r="2"/><circle cx="24" cy="25" r="2"/><circle cx="31" cy="25" r="2"/><circle cx="17" cy="32" r="2"/><circle cx="24" cy="32" r="2"/><circle cx="31" cy="32" r="2"/></g>'},
-    {id:'web', name:'Web Development', tone:'#d98a00', bg:'#fff4e0', desc:'Build real websites from scratch. HTML, CSS and JavaScript for the front end, plus back-end basics, with projects you can show to employers.',
+    {id:'web', fee:'₹10,000', name:'Web Development', tone:'#d98a00', bg:'#fff4e0', desc:'Build real websites from scratch. HTML, CSS and JavaScript for the front end, plus back-end basics, with projects you can show to employers.',
      icon:'<rect x="5" y="10" width="38" height="26" rx="3" fill="currentColor" opacity=".2"/><rect x="5" y="10" width="38" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M19 18l-5 5 5 5M29 18l5 5-5 5M26 16l-4 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 40h20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>'}
   ];
   const batches = [
@@ -46,7 +46,7 @@
       <span class="c-ico"><span><svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg></span></span>
       <h3>${esc(c.name)}</h3>
       <p>${esc(c.desc)}</p>
-      <div class="c-foot"><span>Enquire about ${esc(c.name)}</span><a class="c-go" href="#enquire" data-course="${esc(c.id)}" aria-label="Enquire about ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="c-foot"><span class="c-fee"><b>${esc(c.fee)}</b><small>Course fee</small></span><a class="c-go" href="#enquire" data-course="${esc(c.id)}" aria-label="Enquire about ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     </article>`).join('');
 
   // Pre-select course in the form when "Enquire" is pressed on a card
