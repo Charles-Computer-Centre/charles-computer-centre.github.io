@@ -46,6 +46,14 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ico = c => `<svg viewBox="0 0 48 48" aria-hidden="true">${c.icon}</svg>`;
   const WA = '918210731101';
+  // Google Apps Script web app that saves enquiries to the Google Sheet and emails the centre (empty = WhatsApp only)
+  const SHEET_URL = '';
+  const saveEnquiry = data => {
+    if (!SHEET_URL) return;
+    const body = new URLSearchParams(data);
+    try { if (navigator.sendBeacon && navigator.sendBeacon(SHEET_URL, body)) return; } catch (_) {}
+    fetch(SHEET_URL, {method: 'POST', body, mode: 'no-cors', keepalive: true}).catch(() => {});
+  };
 
   // ---- Header shadow ----
   const top = $('#top');
@@ -126,6 +134,7 @@
       const f = form.elements, c = f.course.options[f.course.selectedIndex].text;
       const time = f.time ? `\nPreferred time: ${f.time.value}` : '';
       const text = `Hello Charles Computer Centre, I would like to book a free demo class.\nName: ${f.name.value.trim()}\nMobile: ${f.phone.value.trim()}\nCourse: ${c}${time}`;
+      saveEnquiry({name: f.name.value.trim(), phone: f.phone.value.trim(), course: c, time: f.time ? f.time.value : '', source: form.id === 'mForm' ? 'Pop-up' : 'Free demo section'});
       window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
       form.reset();
       closeModal();
