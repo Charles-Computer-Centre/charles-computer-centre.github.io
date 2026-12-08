@@ -342,16 +342,5 @@
   }
 
 
-  // ---- Live Google map (hosted site only) ----
-  const map = $('#map');
-  if (map && window.top === window && location.protocol.startsWith('http')) {
-    const f = document.createElement('iframe');
-    f.title = 'Map: Charles Computer Centre, Dhira Chak, Anisabad, Patna';
-    f.loading = 'lazy';
-    f.referrerPolicy = 'no-referrer-when-downgrade';
-    f.src = 'https://www.google.com/maps?q=' + encodeURIComponent('Shiv Laxmi Market, Dhira Chak Main Rd, near Durga Mandir, Anisabad, Patna, Bihar 800014') + '&output=embed';
-    map.prepend(f);
-  }
-
   $('#yr').textContent = new Date().getFullYear();
 }
