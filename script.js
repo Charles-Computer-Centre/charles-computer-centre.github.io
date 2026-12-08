@@ -110,7 +110,10 @@
 
   // ---- How we teach, FAQ, footer ----
   $('#howRow').innerHTML = how.map(([a, b, d, tone, tint, svg], i) => `<div class="how-item rv" style="--rd:${i * .08}s;--tone:${tone};--tint:${tint}"><span class="how-ic"><svg viewBox="0 0 48 48" aria-hidden="true">${svg}</svg></span><h3>${esc(a)}<b>${esc(b)}</b></h3><p>${esc(d)}</p></div>`).join('');
-  $('#faqList').innerHTML = faqs.map(([q, a], i) => `<details class="rv" style="--rd:${i * .05}s"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  $('#faqList').innerHTML = faqs.map(([q, a], i) => `<details name="faq" class="rv" style="--rd:${i * .05}s"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  $('#faqList').addEventListener('toggle', e => {
+    if (e.target.open) $('#faqList').querySelectorAll('details[open]').forEach(d => { if (d !== e.target) d.open = false; });
+  }, true);
   $('#footCourses').innerHTML = courses.map(c => `<a href="#explore" data-id="${esc(c.id)}">${esc(c.name)}</a>`).join('');
   $('#footCourses').addEventListener('click', e => { const a = e.target.closest('a'); if (a) pick(a.dataset.id); });
 

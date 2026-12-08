@@ -193,8 +193,8 @@ button{font-family:inherit}
 .faq-list details[open]{border-color:var(--cyan);box-shadow:0 12px 30px -20px rgba(5,149,206,.6)}
 .faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-weight:600;color:var(--ink)}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--blue);font-size:20px;transition:transform .3s,background .3s,color .3s}
-.faq-list details[open] summary::after{transform:rotate(45deg);background:var(--cyan);color:#fff}
+.faq-list summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;color:var(--blue);background:linear-gradient(currentColor,currentColor) center/12px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 12px no-repeat;background-color:var(--soft);transition:transform .3s,background-color .3s,color .3s}
+.faq-list details[open] summary::after{transform:rotate(45deg);background-color:var(--cyan);color:#fff}
 .faq-list details p{padding:0 22px 18px;margin:0;color:var(--muted)}
 
 /* contact */
