@@ -62,7 +62,7 @@ button{font-family:inherit}
 /* hero slider */
 .hero{padding:28px 0 0}
 .slider{position:relative;display:grid;min-height:460px;border-radius:24px;overflow:hidden;background:#0b1f5c}
-.hslide{grid-area:1/1;position:relative;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:20px;padding:36px 56px 100px;color:#fff;opacity:0;visibility:hidden;transition:opacity .8s,visibility .8s}
+.hslide{grid-area:1/1;position:relative;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:20px;padding:36px 84px 100px;color:#fff;opacity:0;visibility:hidden;transition:opacity .8s,visibility .8s}
 .hslide.on{opacity:1;visibility:visible}
 .hs1{background:radial-gradient(circle at 80% 30%,#1b4fd6 0,transparent 55%),linear-gradient(120deg,#0a1650,#102d8f 60%,#0a1650)}
 .hs2{background:radial-gradient(circle at 85% 40%,#c2185b 0,transparent 55%),linear-gradient(120deg,#1a0b2e,#4a0f4f 55%,#8a1450)}
@@ -450,3 +450,15 @@ body.lock{overflow:hidden}
 .menu a{white-space:nowrap}
 @media (max-width:1080px){.nav-r .pill{display:none}.nav{gap:28px}.menu{gap:24px}}
 .btn-cyan,.btn-yellow{white-space:nowrap}
+
+/* carousel arrow buttons */
+.nav-arrow{position:absolute;top:50%;z-index:6;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s,transform .2s,color .2s,box-shadow .2s}
+.nav-arrow svg{width:22px;height:22px}
+.nav-arrow:hover{background:#fff;color:var(--deep);transform:scale(1.08);box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.nav-arrow:active{transform:scale(.95)}
+.slider>.nav-arrow{margin-top:-46px}
+.slider>.prev{left:14px}.slider>.next{right:14px}
+.nav-arrow.sk{background:#fff;color:var(--deep);border-color:var(--line);box-shadow:0 10px 24px -12px rgba(26,36,57,.45)}
+.nav-arrow.sk:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.stage>.prev{left:max(0px,calc(50% - var(--W) / 2 - 300px))}.stage>.next{right:max(0px,calc(50% - var(--W) / 2 - 300px))}
+@media (max-width:860px){.slider>.nav-arrow{top:auto;bottom:66px;margin-top:0;width:40px;height:40px}.slider>.prev{left:auto;right:64px}.slider>.next{right:16px}.hslide{padding-bottom:120px}.stage>.nav-arrow{width:40px;height:40px}.stage>.prev{left:4px}.stage>.next{right:4px}}

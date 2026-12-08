@@ -75,6 +75,8 @@
   };
   const autoSlide = () => { clearInterval(st); if (!reduce) st = setInterval(() => { if (!sHover && !document.hidden) show(si + 1); }, 5000); };
   dots.forEach((d, j) => d.addEventListener('click', () => { show(j); autoSlide(); }));
+  $('#heroPrev').addEventListener('click', () => { show(si - 1); autoSlide(); });
+  $('#heroNext').addEventListener('click', () => { show(si + 1); autoSlide(); });
   const slider = $('#slider');
   slider.addEventListener('mouseenter', () => sHover = true);
   slider.addEventListener('mouseleave', () => sHover = false);
@@ -315,6 +317,8 @@
 
     apps.forEach((a, i) => a.addEventListener('click', () => { if (i !== cur) { goTo(i); auto(); } }));
     tabs.forEach(t => t.addEventListener('click', () => { goTo(+t.dataset.i); auto(); }));
+    $('#skPrev').addEventListener('click', () => { goTo(cur - 1); auto(); });
+    $('#skNext').addEventListener('click', () => { goTo(cur + 1); auto(); });
     stage.addEventListener('mouseenter', () => hovering = true);
     stage.addEventListener('mouseleave', () => hovering = false);
     // swipe on touch screens
