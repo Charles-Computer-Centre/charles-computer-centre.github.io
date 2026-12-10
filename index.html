@@ -2,6 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google Analytics (GA4)
+     TODO: replace G-XXXXXXXXXX below with your real Measurement ID.
+     Find it in Google Analytics > Admin > Data streams > (your web stream) > Measurement ID.
+     Until the placeholder is replaced, nothing is loaded or tracked. -->
+<script>
+  (function () {
+    var GA_ID = 'G-XXXXXXXXXX';
+    if (GA_ID === 'G-XXXXXXXXXX') return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Computer Courses in Patna | ADCA, DCA, Tally, DSA, Web Development | Charles Computer Centre</title>
 <meta name="claude:search" content="Website for Charles Computer Centre, a computer coaching institute in Patna. Bright white page with a dark blue sliding hero banner, yellow call-to-action badge, pastel popular-course tiles, a tabbed course explorer with fees, a how-we-teach icon row, impact numbers, a free demo booking form that opens WhatsApp, an animated 3D carousel of Excel, PowerPoint, Tally, Word and typing lessons, FAQ, map and a pop-up enquiry form. A landing page for a training institute or computer class.">
